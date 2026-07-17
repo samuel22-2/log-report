@@ -1,0 +1,6 @@
+# Force LF for all text so the access.log SHA-256 the verifier checks stays
+# stable across OSes (a CRLF checkout would change the hash and fail the task).
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+access.log text eol=lf
